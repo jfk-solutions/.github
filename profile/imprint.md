@@ -1,6 +1,8 @@
 ## Impressum
 
-Anbieter und Verantwortlicher für den Seiteninhalt von https://jfk-solutions.de i.S.d. §§ 5, 6 TDG / § 6 MDStV:
+Angaben gemäß § 5 Digitale-Dienste-Gesetz (DDG) und § 18 Abs. 1 Medienstaatsvertrag (MStV).
+
+Anbieter und verantwortlich für den Inhalt von https://jfk-solutions.de:
 
 Jochen Kühner  
 Bachenauerstrasse 9  
@@ -12,7 +14,7 @@ E-Mail-Adresse: jochen.kuehner@jfk-solutions.de
 
 #### Haftung für Inhalte
 
-Die Inhalte unserer Seiten wurden mit größter Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte können wir jedoch keine Gewähr übernehmen. Als Diensteanbieter sind wir gemäß § 7 Abs. 1 TMG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen. Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist jedoch erst ab dem Zeitpunkt der Kenntnis einer konkreten Rechtsverletzung möglich. Bei Bekanntwerden von entsprechenden Rechtsverletzungen werden wir diese Inhalte umgehend entfernen.
+Die Inhalte unserer Seiten wurden mit größter Sorgfalt erstellt. Dennoch können Fehler oder veraltete Angaben auftreten. Für eigene Inhalte sind wir nach den allgemeinen Gesetzen verantwortlich. Gesetzliche Pflichten und Haftungsregelungen bleiben durch diese Hinweise unberührt. Wenn Sie auf rechtswidrige Inhalte aufmerksam werden, bitten wir um einen Hinweis an die oben genannte E-Mail-Adresse. Wir werden den Hinweis prüfen und rechtswidrige Inhalte unverzüglich entfernen.
 
 #### Haftung für Links
 
@@ -29,3 +31,39 @@ Die Nutzung unserer Webseite ist in der Regel ohne Angabe personenbezogener Date
 Wir weisen darauf hin, dass die Datenübertragung im Internet (z. B. bei der Kommunikation per E-Mail) Sicherheitslücken aufweisen kann. Ein lückenloser Schutz der Daten vor dem Zugriff durch Dritte ist nicht möglich.
 
 Der Nutzung von im Rahmen der Impressumspflicht veröffentlichten Kontaktdaten durch Dritte zur Übersendung von nicht ausdrücklich angeforderter Werbung und Informationsmaterialien wird hiermit ausdrücklich widersprochen. Die Betreiber der Seiten behalten sich ausdrücklich rechtliche Schritte im Falle der unverlangten Zusendung von Werbeinformationen, etwa durch Spam-E-Mails, vor.
+
+---
+
+## Legal Notice (English)
+
+Information pursuant to Section 5 of the German Digital Services Act (Digitale-Dienste-Gesetz, DDG) and Section 18(1) of the German Interstate Media Treaty (Medienstaatsvertrag, MStV).
+
+Provider and person responsible for the content of https://jfk-solutions.de:
+
+Jochen Kühner  
+Bachenauerstrasse 9  
+74254 Offenau  
+
+Email address: jochen.kuehner@jfk-solutions.de
+
+### Disclaimer
+
+#### Liability for Content
+
+The content of our website has been prepared with the utmost care. Nevertheless, errors or outdated information may occur. We are responsible for our own content under applicable law. These notices do not affect statutory obligations or liability. If you become aware of unlawful content, please notify us at the email address above. We will review the report and remove unlawful content without undue delay.
+
+#### Liability for Links
+
+Our website contains links to external third-party websites over whose content we have no control. We therefore cannot accept responsibility for this third-party content. The respective provider or operator is always responsible for the content of linked pages. The linked pages were checked for possible legal infringements at the time the links were created. No unlawful content was apparent at that time. However, continuous monitoring of the content of linked pages is not reasonable without concrete indications of an infringement. Upon becoming aware of infringements, we will remove such links immediately.
+
+#### Copyright
+
+The content and works created by the website operators on these pages are subject to German copyright law. Reproduction, editing, distribution and any form of use beyond the limits of copyright law require the written consent of the respective author or creator. Downloads and copies of this website are permitted for private, non-commercial use only. Where content on this website was not created by the operator, the copyrights of third parties are respected. In particular, third-party content is identified as such. If you nevertheless become aware of a copyright infringement, please notify us. Upon becoming aware of infringements, we will remove the relevant content immediately.
+
+#### Data Protection
+
+It is generally possible to use our website without providing personal data. Where personal data (such as names, postal addresses or email addresses) is collected on our website, it is provided voluntarily wherever possible. This data will not be disclosed to third parties without your explicit consent.
+
+Please note that data transmission over the Internet (for example, communication by email) may be subject to security vulnerabilities. Complete protection of data against access by third parties is not possible.
+
+We expressly object to third parties using contact details published as part of the mandatory legal notice to send unsolicited advertising or information materials. The website operators expressly reserve the right to take legal action in the event of unsolicited advertising, such as spam emails.
