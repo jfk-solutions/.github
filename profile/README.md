@@ -1,8 +1,14 @@
 ## JFK-Solutions
 
-# introduction
+We build tools and libraries for industrial automation, PLC diagnostics and engineering file formats.
 
-We provide librays for for accessing data files of siemens PLC software, like TIA Portal, WinCC flexible, ...
+## PLC Viewer for iPhone and iPad
+
+<a href="https://apps.apple.com/app/plc-viewer-by-jfk-solutions/id6852254666"><img align="left" width="64" src="https://raw.githubusercontent.com/jfk-solutions/plc-viewer/main/assets/icon.png" alt="PLC Viewer on the App Store"></a>
+
+Monitor live program blocks directly on compatible Siemens PLCs without a local TIA Portal project. Follow call paths, inspect GRAPH transitions and CEM signals, or ask the optional AI assistant about the values on screen.
+
+**[Download on the App Store](https://apps.apple.com/app/plc-viewer-by-jfk-solutions/id6852254666)** · [Website and demo](https://jfk-solutions.github.io/plc-viewer/?lang=en) · [Repository and support](https://github.com/jfk-solutions/plc-viewer)
 
 # live web projects
 - [TiaQuickView](https://jfk-solutions.github.io/TiaQuickViewDeploy/) - A Online Viewer for TIA, Protool, WinCC, ...
