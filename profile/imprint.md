@@ -2,13 +2,17 @@
 
 Angaben gemäß § 5 Digitale-Dienste-Gesetz (DDG) und § 18 Abs. 1 Medienstaatsvertrag (MStV).
 
-Anbieter und verantwortlich für den Inhalt von https://jfk-solutions.de:
+Anbieter von https://jfk-solutions.de und https://plcprojectviewer.com und verantwortlich für die Inhalte
 
 Jochen Kühner  
 Bachenauerstrasse 9  
 74254 Offenau  
 
 E-Mail-Adresse: jochen.kuehner@jfk-solutions.de
+
+Wirtschafts-Identifikationsnummer gemäß § 139c AO einschließlich Unterscheidungsmerkmal
+
+DE446360587-00001
 
 ### Haftungsausschluss
 
