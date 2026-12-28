@@ -10,6 +10,10 @@ Bachenauerstrasse 9
 
 E-Mail-Adresse: jochen.kuehner@jfk-solutions.de
 
+Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG
+
+DE446360587
+
 Wirtschafts-Identifikationsnummer gemäß § 139c AO einschließlich Unterscheidungsmerkmal
 
 DE446360587-00001
@@ -42,13 +46,21 @@ Der Nutzung von im Rahmen der Impressumspflicht veröffentlichten Kontaktdaten d
 
 Information pursuant to Section 5 of the German Digital Services Act (Digitale-Dienste-Gesetz, DDG) and Section 18(1) of the German Interstate Media Treaty (Medienstaatsvertrag, MStV).
 
-Provider and person responsible for the content of https://jfk-solutions.de:
+Provider of https://jfk-solutions.de and https://plcprojectviewer.com and responsible for their content
 
 Jochen Kühner  
 Bachenauerstrasse 9  
 74254 Offenau  
 
 Email address: jochen.kuehner@jfk-solutions.de
+
+German VAT identification number (§ 27a UStG)
+
+DE446360587
+
+German business identification number including the distinguishing suffix (§ 139c AO)
+
+DE446360587-00001
 
 ### Disclaimer
 
